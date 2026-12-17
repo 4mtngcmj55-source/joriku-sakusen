@@ -1,0 +1,10 @@
+{
+  "name": "上陸 06:30",
+  "short_name": "上陸 06:30",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#16201f",
+  "theme_color": "#1a2224"
+}
